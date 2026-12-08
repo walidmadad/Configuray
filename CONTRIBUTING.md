@@ -48,6 +48,10 @@ When automatic reviews are unavailable, contributors can request a review by pos
 
 Automated reviews complement, but do not replace, human judgment and automated testing.
 
+Automated testing and continuous integration are not yet configured.
+They will be introduced in future development phases.
+Until then, contributors are expected to manually validate their changes before merging.
+
 CodeRabbit feedback is advisory and does not constitute a mandatory approval requirement.
 
 The project maintainer remains responsible for all merge decisions.
