@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+
+language: "en-US"
+
+tone_instructions: >
+  Provide concise, constructive, and actionable feedback.
+  Prioritize correctness, security, maintainability,
+  and simplicity. Avoid unnecessary complexity.
+
+early_access: false
+
+reviews:
+  profile: "assertive"
+  request_changes_workflow: false
+  high_level_summary: true
+  review_status: true
+  poem: false
+  collapse_walkthrough: true
+
+  auto_review:
+    enabled: true
+    auto_incremental_review: true
+    drafts: false
+
+  path_instructions:
+    - path: "**/*.py"
+      instructions: |
+        Review Python code for:
+        - Correctness and readability.
+        - Type safety and appropriate type hints.
+        - PEP 8 compliance.
+        - Separation of concerns.
+        - Error and exception handling.
+        - Security vulnerabilities.
+        - Unnecessary abstractions and overengineering.
+
+    - path: "tests/**"
+      instructions: |
+        Review tests for:
+        - Meaningful assertions.
+        - Edge cases and failure scenarios.
+        - Test isolation.
+        - Deterministic behavior.
+        - Maintainability.
+        - Appropriate test coverage.
+
+    - path: "**/*.md"
+      instructions: |
+        Review documentation for:
+        - Technical accuracy.
+        - Clear and professional English.
+        - Markdown formatting.
+        - Consistency with project objectives.
+        - Broken internal links.
+        - Unimplemented features presented as available.
+
+    - path: ".github/workflows/**"
+      instructions: |
+        Review GitHub Actions workflows for:
+        - Least privilege permissions.
+        - Secure secret handling.
+        - Workflow injection vulnerabilities.
+        - Dependency pinning.
+        - Reproducibility.
+        - Unnecessary workflow complexity.
+
+    - path: "src/**/templates/**"
+      instructions: |
+        Review infrastructure templates for:
+        - Secure defaults.
+        - Reproducibility.
+        - Correct configuration syntax.
+        - Hardcoded credentials.
+        - Compatibility with supported technologies.
+        - Appropriate container security practices.
+
+chat:
+  auto_reply: true
