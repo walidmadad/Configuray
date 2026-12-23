@@ -30,6 +30,8 @@ These features are planned and are not currently available.
 
 - [Product Vision](docs/product-vision.md)
 - [MVP Scope](docs/mvp-scope.md)
+- [Architecture](docs/architecture.md)
+- [Architecture Decision Records](docs/adr/README.md)
 
 ## Roadmap
 
