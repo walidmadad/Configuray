@@ -1,0 +1,37 @@
+[project]
+name = "configuray"
+version = "0.1.0"
+description = "A developer-first CLI for generating secure and reproducible infrastructure configurations."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+authors = [
+    { name = "walidmadad" }
+]
+keywords = [
+    "devops",
+    "docker",
+    "infrastructure",
+    "automation",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Build Tools",
+    "Topic :: System :: Systems Administration",
+]
+
+dependencies = []
+
+[project.scripts]
+configuray = "configuray.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
