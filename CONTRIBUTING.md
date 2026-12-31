@@ -16,6 +16,29 @@ The development workflow consists of:
 6. Review and address relevant feedback.
 7. Validate the changes before merging.
 
+## Python Development
+
+Configuray requires Python 3.12 or later. [Install uv](https://docs.astral.sh/uv/getting-started/installation/) for your platform, then run the following from the repository root.
+
+Install the project and development tools in `.venv` and try the CLI.
+
+```bash
+uv sync --dev
+uv run configuray --help
+uv run configuray --version
+```
+
+Run the local checks before opening a pull request.
+
+```bash
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy src
+uv run pytest
+```
+
+Use `uv run ruff format .` to apply formatting. Run `uv build` to create the source distribution and wheel in `dist/`.
+
 ## Pull Request Reviews
 
 Configuray uses CodeRabbit to assist with automated pull request reviews.
@@ -48,9 +71,7 @@ When automatic reviews are unavailable, contributors can request a review by pos
 
 Automated reviews complement, but do not replace, human judgment and automated testing.
 
-Automated testing and continuous integration are not yet configured.
-They will be introduced in future development phases.
-Until then, contributors are expected to manually validate their changes before merging.
+Until continuous integration is configured, run the local checks and manually validate your changes before merging.
 
 CodeRabbit feedback is advisory and does not constitute a mandatory approval requirement.
 
