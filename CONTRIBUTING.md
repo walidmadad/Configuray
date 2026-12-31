@@ -71,7 +71,7 @@ When automatic reviews are unavailable, contributors can request a review by pos
 
 Automated reviews complement, but do not replace, human judgment and automated testing.
 
-Until continuous integration is configured, run the local checks and manually validate your changes before merging.
+Review the CI results and manually validate your changes before merging.
 
 CodeRabbit feedback is advisory and does not constitute a mandatory approval requirement.
 
